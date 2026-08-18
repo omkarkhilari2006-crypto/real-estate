@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf9f4"/>
+      <stop offset="1" stop-color="#efe8d8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <!-- soft sun -->
+  <circle cx="600" cy="240" r="130" fill="#e3d5b4" opacity="0.55"/>
+  <circle cx="600" cy="240" r="86" fill="#d9c9a3" opacity="0.7"/>
+  <!-- skyline -->
+  <g fill="#b49a5e" opacity="0.28">
+    <rect x="60" y="560" width="70" height="250"/>
+    <rect x="150" y="500" width="56" height="310"/>
+    <rect x="226" y="580" width="88" height="230"/>
+    <rect x="336" y="470" width="50" height="340"/>
+    <rect x="408" y="540" width="96" height="270"/>
+    <rect x="526" y="500" width="58" height="310"/>
+    <rect x="606" y="560" width="84" height="250"/>
+    <rect x="712" y="520" width="60" height="290"/>
+  </g>
+  <g fill="#cbb47d" opacity="0.18">
+    <rect x="96" y="600" width="40" height="210"/>
+    <rect x="262" y="620" width="52" height="190"/>
+    <rect x="452" y="585" width="42" height="225"/>
+    <rect x="646" y="600" width="46" height="210"/>
+  </g>
+  <!-- ground line -->
+  <rect x="0" y="812" width="800" height="2" fill="#b49a5e" opacity="0.5"/>
+  <!-- brand -->
+  <g text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">
+    <text x="400" y="900" font-size="44" letter-spacing="6" fill="#8a6f38" font-weight="600">IMPRESSIVE</text>
+    <text x="400" y="936" font-size="16" letter-spacing="10" fill="#8a6f38" opacity="0.85">REAL ESTATE LLC · DUBAI</text>
+    <text x="400" y="972" font-size="13" letter-spacing="3" fill="#a79c84" font-family="Arial, sans-serif">PHOTO PLACEHOLDER — REPLACE WITH YOUR IMAGE</text>
+  </g>
+</svg>
